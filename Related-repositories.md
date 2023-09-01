@@ -1,4 +1,4 @@
-# 実証事業者が公開するリポジトリ
+## 実証事業者が公開するリポジトリ
 
 <table>
     <tr>
@@ -20,5 +20,22 @@
         <td>Trajectory,Ltd</td>
         <td><a href="https://github.com/trajectoryjp/spatial_id_viewer">spatial_id_viewer</a></td>
         <td>空間IDビューアーとその関連ライブラリ（TypeScript版）</td>
+    </tr>
+</table>
+
+
+## 政府が公開するリポジトリ
+
+<table>
+    <tr>
+        <th>公開者</th>
+        <th>リポジトリ名</th>
+        <th>説明（言語）</th>
+    </tr>
+    <tr>
+        <td>国土交通省</td>
+        <td><a href="https://github.com/Project-PLATEAU/PLATEAU-generator-for-spatialid">PLATEAU-generator-for-spatialid
+</a></td>
+        <td>PLATEAUのための空間ID生成ツール（Python）</td>
     </tr>
 </table>
